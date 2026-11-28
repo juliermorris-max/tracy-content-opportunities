@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-11-27T17:26:18.741438+00:00",
+  "completed_at": "2026-11-28T16:08:48.439230+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1602,
+  "postings_scanned": 1601,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -179,7 +179,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Arbeitnow",
