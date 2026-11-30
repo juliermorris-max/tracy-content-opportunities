@@ -1,9 +1,34 @@
 {
-  "completed_at": "2026-11-29T16:13:14.686996+00:00",
+  "completed_at": "2026-11-30T20:12:09.527654+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1601,
+  "postings_scanned": 1597,
   "jobs": [
+    {
+      "title": "Enterprise Content Marketing Manager (Remote Europe)",
+      "company": "n8n",
+      "location": "Berlin, Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; Italy; Netherlands; Hungary; Moldova; Kosovo; Portugal; France; Poland; Serbia; Germany; Austria; Switzerland; Montenegro; London, United Kingdom; Albania; Lithuania; Slovakia; Europe; Ireland; Bulgaria; Denmark; Czech Republic; United Kingdom; Croatia; Spain; Greece; Ukraine; Sweden",
+      "url": "https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68/application",
+      "remote": true,
+      "employment": "FullTime",
+      "salary": "Not published",
+      "published": "2026-11-30T18:04:01.026+00:00",
+      "source": "n8n",
+      "source_kind": "ashby",
+      "score": 74,
+      "why": [
+        "Content strategy and governance",
+        "Content workflows and operations",
+        "SEO and content marketing",
+        "Health / wellbeing subject matter"
+      ],
+      "arrangement": "Remote · Spain",
+      "location_evidence": "Spain is explicitly listed for this remote role.",
+      "regional": false,
+      "notes": [],
+      "link_status": "Posting page checked",
+      "first_found": "2026-11-30T20:12:01.510377+00:00"
+    },
     {
       "title": "Content Marketing Manager",
       "company": "Canonical",
@@ -109,12 +134,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 29
+      "count": 32
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 137
+      "count": 133
     },
     {
       "name": "Wikimedia",
@@ -124,7 +149,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 27
+      "count": 25
     },
     {
       "name": "Contentsquare",
@@ -144,7 +169,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 77
+      "count": 83
     },
     {
       "name": "DeepL",
@@ -154,12 +179,12 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 109
+      "count": 105
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 29
+      "count": 26
     },
     {
       "name": "Linear",
@@ -174,12 +199,12 @@
     {
       "name": "Notion",
       "status": "OK",
-      "count": 174
+      "count": 177
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Arbeitnow",
@@ -199,17 +224,17 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 115
+      "count": 111
     },
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 8
+      "count": 9
     }
   ]
 }
