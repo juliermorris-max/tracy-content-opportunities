@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-11-30T20:12:01.510377+00:00",
+  "attempted_at": "2026-12-02T04:22:54.836266+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1597,
+  "postings_scanned": 1599,
   "candidates": 5,
   "verified": 4,
   "errors": [
@@ -21,17 +21,17 @@
     {
       "name": "Canonical",
       "status": "OK",
-      "count": 319
+      "count": 318
     },
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 133
+      "count": 130
     },
     {
       "name": "Wikimedia",
@@ -41,7 +41,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 25
+      "count": 22
     },
     {
       "name": "Contentsquare",
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 83
+      "count": 87
     },
     {
       "name": "DeepL",
@@ -71,32 +71,32 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 105
+      "count": 107
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 26
+      "count": 24
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 78
+      "count": 77
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 177
+      "count": 180
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Arbeitnow",
@@ -111,17 +111,17 @@
     {
       "name": "Modern Health",
       "status": "OK",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 38
+      "count": 35
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 111
+      "count": 113
     },
     {
       "name": "Lodgify",
