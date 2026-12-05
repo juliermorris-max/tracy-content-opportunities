@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-04T15:54:16.250588+00:00",
+  "attempted_at": "2026-12-05T16:20:04.040626+00:00",
   "sources_ok": 23,
   "sources_total": 23,
   "postings_scanned": 1592,
@@ -26,22 +26,22 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 30
+      "count": 33
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 143
+      "count": 137
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 14
+      "count": 15
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Contentsquare",
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 82
+      "count": 87
     },
     {
       "name": "DeepL",
@@ -76,12 +76,12 @@
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 20
+      "count": 19
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 31
+      "count": 30
     },
     {
       "name": "Lovable",
@@ -91,12 +91,12 @@
     {
       "name": "Notion",
       "status": "OK",
-      "count": 176
+      "count": 177
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Arbeitnow",
