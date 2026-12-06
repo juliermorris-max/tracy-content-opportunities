@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-05T16:20:04.040626+00:00",
+  "attempted_at": "2026-12-06T16:20:43.365740+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1592,
+  "postings_scanned": 1587,
   "candidates": 6,
   "verified": 5,
   "errors": [
@@ -86,7 +86,7 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 75
+      "count": 72
     },
     {
       "name": "Notion",
@@ -96,7 +96,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Arbeitnow",
@@ -116,7 +116,7 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 34
+      "count": 33
     },
     {
       "name": "Perk",
