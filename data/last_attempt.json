@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-06T16:20:43.365740+00:00",
+  "attempted_at": "2026-12-07T20:43:49.018387+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1587,
+  "postings_scanned": 1576,
   "candidates": 6,
   "verified": 5,
   "errors": [
@@ -21,7 +21,7 @@
     {
       "name": "Canonical",
       "status": "OK",
-      "count": 318
+      "count": 319
     },
     {
       "name": "Flo Health",
@@ -31,7 +31,7 @@
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 137
+      "count": 133
     },
     {
       "name": "Wikimedia",
@@ -41,7 +41,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Contentsquare",
@@ -51,32 +51,32 @@
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 31
+      "count": 30
     },
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 21
+      "count": 22
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 87
+      "count": 86
     },
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 9
+      "count": 8
     },
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 95
+      "count": 91
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 19
+      "count": 22
     },
     {
       "name": "Linear",
@@ -86,12 +86,12 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 72
+      "count": 74
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 177
+      "count": 173
     },
     {
       "name": "Remotive",
@@ -106,7 +106,7 @@
     {
       "name": "Wallapop",
       "status": "OK",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Modern Health",
@@ -116,17 +116,17 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 116
+      "count": 111
     },
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 9
+      "count": 10
     }
   ],
   "success": true
