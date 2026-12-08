@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-07T20:43:55.831959+00:00",
+  "completed_at": "2026-12-08T19:29:21.158329+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1576,
+  "postings_scanned": 1564,
   "jobs": [
     {
       "title": "Enterprise Content Marketing Manager (Remote Europe)",
@@ -137,6 +137,32 @@
       ],
       "link_status": "Posting page checked",
       "first_found": "2026-12-04T15:54:16.250588+00:00"
+    },
+    {
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "location": "United States; Spain; Brazil; United Kingdom; Canada",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48/application",
+      "remote": true,
+      "employment": "FullTime",
+      "salary": "Not published",
+      "published": "2026-12-08T13:59:29.633+00:00",
+      "source": "ElevenLabs",
+      "source_kind": "ashby",
+      "score": 57,
+      "why": [
+        "Content workflows and operations",
+        "Localization and accessibility"
+      ],
+      "arrangement": "Remote · Spain",
+      "location_evidence": "Spain is explicitly listed for this remote role.",
+      "regional": false,
+      "notes": [
+        "Check travel expectations",
+        "Seniority not explicit — check scope"
+      ],
+      "link_status": "Posting page checked",
+      "first_found": "2026-12-08T19:29:12.400477+00:00"
     }
   ],
   "errors": [
@@ -160,32 +186,32 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 33
+      "count": 35
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 133
+      "count": 119
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 15
+      "count": 13
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 26
+      "count": 28
     },
     {
       "name": "Contentsquare",
       "status": "OK",
-      "count": 28
+      "count": 25
     },
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 30
+      "count": 29
     },
     {
       "name": "Synthesia",
@@ -195,7 +221,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 86
+      "count": 83
     },
     {
       "name": "DeepL",
@@ -210,27 +236,27 @@
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 74
+      "count": 77
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 173
+      "count": 174
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Arbeitnow",
@@ -255,7 +281,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 111
+      "count": 113
     },
     {
       "name": "Lodgify",
