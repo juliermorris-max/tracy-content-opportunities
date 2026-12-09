@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-08T19:29:21.158329+00:00",
+  "completed_at": "2026-12-09T22:24:16.851132+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1564,
+  "postings_scanned": 1561,
   "jobs": [
     {
       "title": "Enterprise Content Marketing Manager (Remote Europe)",
@@ -113,32 +113,6 @@
       "first_found": "2026-11-11T22:21:15.457173+00:00"
     },
     {
-      "title": "Conversational Banking : Conversation Designer",
-      "company": "N26",
-      "location": "Barcelona",
-      "url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
-      "remote": false,
-      "employment": "Not specified",
-      "salary": "Not published",
-      "published": "",
-      "source": "N26",
-      "source_kind": "greenhouse",
-      "score": 62,
-      "why": [
-        "UX writing and content design",
-        "Localization and accessibility",
-        "Health / wellbeing subject matter"
-      ],
-      "arrangement": "Barcelona · office/hybrid; check posting",
-      "location_evidence": "Barcelona is listed as a work location.",
-      "regional": false,
-      "notes": [
-        "Seniority not explicit — check scope"
-      ],
-      "link_status": "Posting page checked",
-      "first_found": "2026-12-04T15:54:16.250588+00:00"
-    },
-    {
       "title": "Content Operations - Audiobooks",
       "company": "ElevenLabs",
       "location": "United States; Spain; Brazil; United Kingdom; Canada",
@@ -186,57 +160,57 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 119
+      "count": 127
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 13
+      "count": 14
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 28
+      "count": 25
     },
     {
       "name": "Contentsquare",
       "status": "OK",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 22
+      "count": 19
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 83
+      "count": 81
     },
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 8
+      "count": 7
     },
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 91
+      "count": 87
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Linear",
@@ -246,17 +220,17 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 77
+      "count": 80
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 174
+      "count": 171
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 15
+      "count": 13
     },
     {
       "name": "Arbeitnow",
@@ -276,17 +250,17 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 34
+      "count": 33
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 113
+      "count": 112
     },
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 10
+      "count": 11
     }
   ]
 }
