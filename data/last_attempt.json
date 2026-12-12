@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-12T00:27:04.041922+00:00",
+  "attempted_at": "2026-12-12T23:03:07.598494+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1553,
+  "postings_scanned": 1548,
   "candidates": 6,
   "verified": 5,
   "errors": [
@@ -26,12 +26,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 123
+      "count": 118
     },
     {
       "name": "Wikimedia",
@@ -96,7 +96,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Arbeitnow",

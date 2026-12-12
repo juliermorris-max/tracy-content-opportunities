@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-12T00:27:12.411250+00:00",
+  "completed_at": "2026-12-12T23:03:16.500867+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1553,
+  "postings_scanned": 1548,
   "jobs": [
     {
       "title": "Enterprise Content Marketing Manager (Remote Europe)",
@@ -160,12 +160,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 123
+      "count": 118
     },
     {
       "name": "Wikimedia",
@@ -230,7 +230,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Arbeitnow",
