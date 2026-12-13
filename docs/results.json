@@ -1,34 +1,9 @@
 {
-  "completed_at": "2026-12-12T23:03:16.500867+00:00",
+  "completed_at": "2026-12-13T22:48:50.269420+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1548,
+  "postings_scanned": 1542,
   "jobs": [
-    {
-      "title": "Enterprise Content Marketing Manager (Remote Europe)",
-      "company": "n8n",
-      "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Moldova; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-      "url": "https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68/application",
-      "remote": true,
-      "employment": "FullTime",
-      "salary": "Not published",
-      "published": "2026-11-30T18:04:01.026+00:00",
-      "source": "n8n",
-      "source_kind": "ashby",
-      "score": 74,
-      "why": [
-        "Content strategy and governance",
-        "Content workflows and operations",
-        "SEO and content marketing",
-        "Health / wellbeing subject matter"
-      ],
-      "arrangement": "Remote · Spain",
-      "location_evidence": "Spain is explicitly listed for this remote role.",
-      "regional": false,
-      "notes": [],
-      "link_status": "Posting page checked",
-      "first_found": "2026-11-30T20:12:01.510377+00:00"
-    },
     {
       "title": "Content Marketing Manager",
       "company": "Canonical",
@@ -165,7 +140,7 @@
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 118
+      "count": 116
     },
     {
       "name": "Wikimedia",
@@ -185,7 +160,7 @@
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Synthesia",
@@ -195,7 +170,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 84
+      "count": 80
     },
     {
       "name": "DeepL",
@@ -205,7 +180,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 84
+      "count": 83
     },
     {
       "name": "Pleo",

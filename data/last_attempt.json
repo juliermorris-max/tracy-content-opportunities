@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-12T23:03:07.598494+00:00",
+  "attempted_at": "2026-12-13T22:48:44.617109+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1548,
-  "candidates": 6,
-  "verified": 5,
+  "postings_scanned": 1542,
+  "candidates": 5,
+  "verified": 4,
   "errors": [
     {
       "source": "Remotive",
@@ -31,7 +31,7 @@
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 118
+      "count": 116
     },
     {
       "name": "Wikimedia",
@@ -51,7 +51,7 @@
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Synthesia",
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 84
+      "count": 80
     },
     {
       "name": "DeepL",
@@ -71,7 +71,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 84
+      "count": 83
     },
     {
       "name": "Pleo",
