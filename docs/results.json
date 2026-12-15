@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-13T22:48:50.269420+00:00",
+  "completed_at": "2026-12-15T03:33:32.839274+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1542,
+  "postings_scanned": 1536,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -135,12 +135,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 39
+      "count": 38
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 116
+      "count": 118
     },
     {
       "name": "Wikimedia",
@@ -150,7 +150,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 27
+      "count": 24
     },
     {
       "name": "Contentsquare",
@@ -160,12 +160,12 @@
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 31
+      "count": 30
     },
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 19
+      "count": 18
     },
     {
       "name": "n8n",
@@ -175,22 +175,22 @@
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 7
+      "count": 6
     },
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 83
+      "count": 89
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 23
+      "count": 21
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Lovable",
@@ -200,7 +200,7 @@
     {
       "name": "Notion",
       "status": "OK",
-      "count": 172
+      "count": 171
     },
     {
       "name": "Remotive",
@@ -225,12 +225,12 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 32
+      "count": 30
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 104
+      "count": 101
     },
     {
       "name": "Lodgify",
