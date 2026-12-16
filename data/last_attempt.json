@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-16T02:55:13.288301+00:00",
+  "attempted_at": "2026-12-16T17:55:56.433163+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1537,
+  "postings_scanned": 1535,
   "candidates": 5,
   "verified": 4,
   "errors": [
@@ -26,12 +26,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 39
+      "count": 38
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 119
+      "count": 121
     },
     {
       "name": "Wikimedia",
@@ -56,12 +56,12 @@
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 18
+      "count": 16
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 78
+      "count": 77
     },
     {
       "name": "DeepL",
@@ -76,7 +76,7 @@
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 24
+      "count": 22
     },
     {
       "name": "Linear",
@@ -96,7 +96,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Arbeitnow",
@@ -121,7 +121,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 101
+      "count": 102
     },
     {
       "name": "Lodgify",
