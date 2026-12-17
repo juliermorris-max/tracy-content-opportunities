@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-16T17:55:56.433163+00:00",
+  "attempted_at": "2026-12-17T14:17:29.649245+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1535,
+  "postings_scanned": 1524,
   "candidates": 5,
   "verified": 4,
   "errors": [
@@ -26,12 +26,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 38
+      "count": 37
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 121
+      "count": 119
     },
     {
       "name": "Wikimedia",
@@ -41,12 +41,12 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 26
+      "count": 24
     },
     {
       "name": "Contentsquare",
       "status": "OK",
-      "count": 21
+      "count": 19
     },
     {
       "name": "Heetch",
@@ -56,12 +56,12 @@
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 16
+      "count": 15
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 77
+      "count": 76
     },
     {
       "name": "DeepL",
@@ -71,7 +71,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 92
+      "count": 90
     },
     {
       "name": "Pleo",
@@ -91,7 +91,7 @@
     {
       "name": "Notion",
       "status": "OK",
-      "count": 169
+      "count": 171
     },
     {
       "name": "Remotive",
@@ -116,17 +116,17 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Perk",
       "status": "OK",
-      "count": 102
+      "count": 100
     },
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 14
+      "count": 13
     }
   ],
   "success": true
