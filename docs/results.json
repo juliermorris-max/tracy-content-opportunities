@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-17T14:17:37.463664+00:00",
+  "completed_at": "2026-12-18T13:48:38.331018+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1524,
+  "postings_scanned": 1523,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -135,22 +135,22 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 37
+      "count": 39
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 119
+      "count": 120
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 15
+      "count": 14
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 24
+      "count": 21
     },
     {
       "name": "Contentsquare",
@@ -165,12 +165,12 @@
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 15
+      "count": 12
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 76
+      "count": 77
     },
     {
       "name": "DeepL",
@@ -185,7 +185,7 @@
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 22
+      "count": 20
     },
     {
       "name": "Linear",
@@ -195,17 +195,17 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 79
+      "count": 78
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 171
+      "count": 172
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Arbeitnow",
@@ -215,12 +215,12 @@
     {
       "name": "Wallapop",
       "status": "OK",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Modern Health",
       "status": "OK",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Docplanner",
@@ -230,7 +230,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 100
+      "count": 103
     },
     {
       "name": "Lodgify",
