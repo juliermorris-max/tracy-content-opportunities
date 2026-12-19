@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-18T13:48:29.833106+00:00",
+  "attempted_at": "2026-12-19T13:12:16.657600+00:00",
   "sources_ok": 23,
   "sources_total": 23,
   "postings_scanned": 1523,
@@ -31,7 +31,7 @@
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 120
+      "count": 111
     },
     {
       "name": "Wikimedia",
@@ -41,7 +41,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Contentsquare",
@@ -56,12 +56,12 @@
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 12
+      "count": 11
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 77
+      "count": 78
     },
     {
       "name": "DeepL",
@@ -71,12 +71,12 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 90
+      "count": 87
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 20
+      "count": 22
     },
     {
       "name": "Linear",
@@ -91,7 +91,7 @@
     {
       "name": "Notion",
       "status": "OK",
-      "count": 172
+      "count": 173
     },
     {
       "name": "Remotive",
@@ -121,7 +121,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 103
+      "count": 111
     },
     {
       "name": "Lodgify",
