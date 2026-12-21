@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-20T13:15:46.022099+00:00",
+  "completed_at": "2026-12-21T16:50:32.886248+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1515,
+  "postings_scanned": 1506,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -135,12 +135,12 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 39
+      "count": 38
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 104
+      "count": 105
     },
     {
       "name": "Wikimedia",
@@ -150,12 +150,12 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Contentsquare",
       "status": "OK",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Heetch",
@@ -165,22 +165,22 @@
     {
       "name": "Synthesia",
       "status": "OK",
-      "count": 11
+      "count": 14
     },
     {
       "name": "n8n",
       "status": "OK",
-      "count": 78
+      "count": 76
     },
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 6
+      "count": 7
     },
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 87
+      "count": 81
     },
     {
       "name": "Pleo",
@@ -205,7 +205,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Arbeitnow",
@@ -225,7 +225,7 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 27
+      "count": 25
     },
     {
       "name": "Perk",
