@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-22T14:57:23.479414+00:00",
+  "attempted_at": "2026-12-23T14:51:43.432549+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1506,
-  "candidates": 5,
-  "verified": 4,
+  "postings_scanned": 1484,
+  "candidates": 4,
+  "verified": 3,
   "errors": [
     {
       "source": "Remotive",
@@ -26,22 +26,22 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 38
+      "count": 35
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 104
+      "count": 97
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 15
+      "count": 17
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 21
+      "count": 19
     },
     {
       "name": "Contentsquare",
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 75
+      "count": 76
     },
     {
       "name": "DeepL",
@@ -71,32 +71,32 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 79
+      "count": 74
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 22
+      "count": 20
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 33
+      "count": 32
     },
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 77
+      "count": 76
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 176
+      "count": 174
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Arbeitnow",
@@ -106,7 +106,7 @@
     {
       "name": "Wallapop",
       "status": "OK",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Modern Health",
@@ -116,7 +116,7 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Perk",
@@ -126,7 +126,7 @@
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 12
+      "count": 11
     }
   ],
   "success": true

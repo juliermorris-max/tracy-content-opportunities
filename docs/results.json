@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-22T14:57:30.855588+00:00",
+  "completed_at": "2026-12-23T14:51:55.281654+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1506,
+  "postings_scanned": 1484,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -86,32 +86,6 @@
       ],
       "link_status": "Posting page checked",
       "first_found": "2026-11-11T22:21:15.457173+00:00"
-    },
-    {
-      "title": "Content Operations - Audiobooks",
-      "company": "ElevenLabs",
-      "location": "United States; Spain; Brazil; United Kingdom; Canada",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48/application",
-      "remote": true,
-      "employment": "FullTime",
-      "salary": "Not published",
-      "published": "2026-12-08T13:59:29.633+00:00",
-      "source": "ElevenLabs",
-      "source_kind": "ashby",
-      "score": 57,
-      "why": [
-        "Content workflows and operations",
-        "Localization and accessibility"
-      ],
-      "arrangement": "Remote · Spain",
-      "location_evidence": "Spain is explicitly listed for this remote role.",
-      "regional": false,
-      "notes": [
-        "Check travel expectations",
-        "Seniority not explicit — check scope"
-      ],
-      "link_status": "Posting page checked",
-      "first_found": "2026-12-08T19:29:12.400477+00:00"
     }
   ],
   "errors": [
@@ -135,22 +109,22 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 38
+      "count": 35
     },
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 104
+      "count": 97
     },
     {
       "name": "Wikimedia",
       "status": "OK",
-      "count": 15
+      "count": 17
     },
     {
       "name": "N26",
       "status": "OK",
-      "count": 21
+      "count": 19
     },
     {
       "name": "Contentsquare",
@@ -170,7 +144,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 75
+      "count": 76
     },
     {
       "name": "DeepL",
@@ -180,32 +154,32 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 79
+      "count": 74
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 22
+      "count": 20
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 33
+      "count": 32
     },
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 77
+      "count": 76
     },
     {
       "name": "Notion",
       "status": "OK",
-      "count": 176
+      "count": 174
     },
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Arbeitnow",
@@ -215,7 +189,7 @@
     {
       "name": "Wallapop",
       "status": "OK",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Modern Health",
@@ -225,7 +199,7 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Perk",
@@ -235,7 +209,7 @@
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 12
+      "count": 11
     }
   ]
 }
