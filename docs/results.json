@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-23T14:51:55.281654+00:00",
+  "completed_at": "2026-12-24T14:49:15.073783+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1484,
+  "postings_scanned": 1472,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -124,7 +124,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 19
+      "count": 17
     },
     {
       "name": "Contentsquare",
@@ -154,22 +154,22 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 74
+      "count": 70
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 20
+      "count": 19
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 32
+      "count": 30
     },
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 76
+      "count": 71
     },
     {
       "name": "Notion",
@@ -189,7 +189,7 @@
     {
       "name": "Wallapop",
       "status": "OK",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Modern Health",
@@ -209,7 +209,7 @@
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 11
+      "count": 12
     }
   ]
 }
