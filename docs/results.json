@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-24T14:49:15.073783+00:00",
+  "completed_at": "2026-12-25T14:44:26.882234+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1472,
+  "postings_scanned": 1468,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -144,7 +144,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 76
+      "count": 75
     },
     {
       "name": "DeepL",
@@ -154,7 +154,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 70
+      "count": 66
     },
     {
       "name": "Pleo",
@@ -169,7 +169,7 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Notion",

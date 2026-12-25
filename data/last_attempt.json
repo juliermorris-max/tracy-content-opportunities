@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-24T14:49:08.776327+00:00",
+  "attempted_at": "2026-12-25T14:44:21.262851+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1472,
+  "postings_scanned": 1468,
   "candidates": 4,
   "verified": 3,
   "errors": [
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 76
+      "count": 75
     },
     {
       "name": "DeepL",
@@ -71,7 +71,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 70
+      "count": 66
     },
     {
       "name": "Pleo",
@@ -86,7 +86,7 @@
     {
       "name": "Lovable",
       "status": "OK",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Notion",
