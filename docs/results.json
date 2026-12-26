@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-25T14:44:26.882234+00:00",
+  "completed_at": "2026-12-26T14:07:42.622718+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1468,
+  "postings_scanned": 1463,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -179,7 +179,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Arbeitnow",
@@ -204,7 +204,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 109
+      "count": 105
     },
     {
       "name": "Lodgify",
