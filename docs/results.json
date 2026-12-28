@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-27T14:29:27.087776+00:00",
+  "completed_at": "2026-12-28T17:43:13.087471+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1463,
+  "postings_scanned": 1458,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -109,7 +109,7 @@
     {
       "name": "Flo Health",
       "status": "OK",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Grafanalabs",
@@ -124,7 +124,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Contentsquare",
@@ -134,7 +134,7 @@
     {
       "name": "Heetch",
       "status": "OK",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Synthesia",
@@ -144,17 +144,17 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 75
+      "count": 78
     },
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 7
+      "count": 6
     },
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 66
+      "count": 63
     },
     {
       "name": "Pleo",
@@ -179,7 +179,7 @@
     {
       "name": "Remotive",
       "status": "OK",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Arbeitnow",
@@ -204,12 +204,12 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 105
+      "count": 104
     },
     {
       "name": "Lodgify",
       "status": "OK",
-      "count": 12
+      "count": 11
     }
   ]
 }
