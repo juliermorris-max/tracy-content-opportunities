@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-28T17:43:06.679067+00:00",
+  "attempted_at": "2026-12-29T15:44:46.307871+00:00",
   "sources_ok": 23,
   "sources_total": 23,
   "postings_scanned": 1458,
@@ -31,7 +31,7 @@
     {
       "name": "Grafanalabs",
       "status": "OK",
-      "count": 97
+      "count": 92
     },
     {
       "name": "Wikimedia",
@@ -61,7 +61,7 @@
     {
       "name": "n8n",
       "status": "OK",
-      "count": 78
+      "count": 80
     },
     {
       "name": "DeepL",
@@ -71,17 +71,17 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 63
+      "count": 67
     },
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Linear",
       "status": "OK",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Lovable",
@@ -116,7 +116,7 @@
     {
       "name": "Docplanner",
       "status": "OK",
-      "count": 26
+      "count": 25
     },
     {
       "name": "Perk",
