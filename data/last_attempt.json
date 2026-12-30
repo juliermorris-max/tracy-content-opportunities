@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-29T15:44:46.307871+00:00",
+  "attempted_at": "2026-12-30T15:03:25.933039+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1458,
+  "postings_scanned": 1459,
   "candidates": 4,
   "verified": 3,
   "errors": [
@@ -76,7 +76,7 @@
     {
       "name": "Pleo",
       "status": "OK",
-      "count": 18
+      "count": 21
     },
     {
       "name": "Linear",
@@ -121,7 +121,7 @@
     {
       "name": "Perk",
       "status": "OK",
-      "count": 104
+      "count": 102
     },
     {
       "name": "Lodgify",
