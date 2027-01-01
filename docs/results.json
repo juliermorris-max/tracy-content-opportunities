@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-31T15:15:35.928799+00:00",
+  "completed_at": "2027-01-01T15:47:05.901783+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1457,
+  "postings_scanned": 1454,
   "jobs": [
     {
       "title": "Content Marketing Manager",
@@ -154,7 +154,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 66
+      "count": 63
     },
     {
       "name": "Pleo",

@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-31T15:15:24.796539+00:00",
+  "attempted_at": "2027-01-01T15:47:00.227405+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1457,
+  "postings_scanned": 1454,
   "candidates": 4,
   "verified": 3,
   "errors": [
@@ -71,7 +71,7 @@
     {
       "name": "ElevenLabs",
       "status": "OK",
-      "count": 66
+      "count": 63
     },
     {
       "name": "Pleo",
