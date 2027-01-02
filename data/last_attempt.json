@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2027-01-01T15:47:00.227405+00:00",
+  "attempted_at": "2027-01-02T14:26:08.499354+00:00",
   "sources_ok": 23,
   "sources_total": 23,
-  "postings_scanned": 1454,
+  "postings_scanned": 1455,
   "candidates": 4,
   "verified": 3,
   "errors": [
@@ -41,7 +41,7 @@
     {
       "name": "N26",
       "status": "OK",
-      "count": 17
+      "count": 19
     },
     {
       "name": "Contentsquare",
@@ -66,7 +66,7 @@
     {
       "name": "DeepL",
       "status": "OK",
-      "count": 6
+      "count": 5
     },
     {
       "name": "ElevenLabs",
